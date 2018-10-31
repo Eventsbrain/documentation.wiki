@@ -1,0 +1,1 @@
+<swagger>https://api.eventsbrain.io/api/v1/api-docs.json</swagger>
